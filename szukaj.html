@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wyniki wyszukiwania — Książki</title>
+  <link rel='stylesheet' type='text/css' media='screen' href='szukaj.css'>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="szukaj.html">Biblioteka</a></div>
+        <div class="search-inline">
+            <input id="q" name="szukaj" placeholder="Szukaj książek, autorów..." aria-label="Szukaj" />
+            <button id="searchBtn">Szukaj</button>
+        </div>
+        <div id="btnZalogoj" class="account" style="display: none;"><a href="login.html">Zaloguj</a></div>
+    </header>
+
+    <main>
+        <aside class="filters" aria-label="Filtry">
+            <h4>Filtry</h4>
+            <div class="filter-group">
+                <label for="genre">Gatunek</label>
+                <select id="genre">
+                    <option value="">Wszystkie</option>
+                    <option value="Arts">Sztuka</option>
+                    <option value="Autobiogra">Autobiografia</option>
+                    <option value="Biography">Biografia</option>
+                    <option value="Business">Biznes</option>
+                    <option value="Economics">Ekonomia</option>
+                    <option value="Education">Edukacja</option>
+                    <option value="Fiction">Fikcja</option>
+                    <option value="Health">Zdrowie</option>
+                    <option value="Fantasy">Fantastyka</option>
+                    <option value="History">Historia</option>
+                    <option value="Law">Prawo</option>
+                    <option value="Management">Zarządzanie</option>
+                    <option value="Personal D">Osobiste</option>
+                    <option value="Philosophy">Filozofia</option>
+                    <option value="Photograph">Fotografia</option>
+                    <option value="Thriller">Thriller</option>
+                    <option value="Story">Opowieść</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="format">Status</label>
+                <select id="format">
+                    <option value="">Wszystkie</option>
+                    <option value="dostępna">Dostępne</option>
+                    <option value="niedostępna">Niedostępne</option>
+                </select>
+            </div>
+            <div style="margin-top:10px; margin-bottom:15px;"><button id="resetFilters" class="btn">Wyczyść filtry</button></div>
+            <div class="filter-group">
+                <label for="sort">Sortuj:</label>
+                <select id="sort">
+                    <option value="zalpha">Z → A</option>
+                    <option value="alpha">A → Z</option>
+                </select>
+            </div>
+            <!---<div class="filter-group">
+                <label for="yearMin">Rok wydania (od)</label>
+                <input id="yearMin" type="number" min="1800" max="2025" placeholder="1990" />
+            </div>
+            <div class="filter-group">
+                <label>Ocena</label>
+                <label><input type="radio" name="rating" value="" checked/> Wszystkie</label>
+                <label><input type="radio" name="rating" value="4"/> ≥ 4</label>
+                <label><input type="radio" name="rating" value="4.5"/> ≥ 4.5</label>
+            </div>--->
+            
+        </aside>
+
+        <section class="results-wrap">
+            <div class="results-header">
+                <div id="resultsInfo">Wpisz zapytanie i naciśnij „Szukaj”</div>
+            </div>
+            <div id="results" class="results-list"></div>
+            <div id="pagination" class="pagination"></div>
+        </section>
+    </main>
+    <div id="reservationModal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            
+            <h3>Rezerwacja książki</h3>
+            <p>Wybrałeś książkę: <strong id="modal-book-title">...</strong></p>
+            
+            <form id="reservationForm">
+                <input type="hidden" id="modal-book-id" name="book_id">
+                
+                <label for="pickup_date">Data odbioru:</label>
+                <input type="date" id="odbior_data" name="odbior_data" required>
+                <br><br>
+                <label for="return_date">Data zwrotu:</label>
+                <input type="date" id="zwrot_data" name="zwrot_data" required>
+                <p>maksymalny okres: 3 miesiące</p>
+                
+                <div class="modal-actions">
+                    <button type="button" class="btn-submit" onclick="submitReservation()">Potwierdzam rezerwację</button>
+                    <button type="button" class="btn-cancel" onclick="closeModal()">Anuluj</button>
+                </div>
+            </form>
+        </div>  
+    </div>
+    <script src="szukaj.js"></script>
+</body>
+</html>

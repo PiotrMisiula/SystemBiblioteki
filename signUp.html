@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Biblioteka Miejska - Rejestracja</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='login.css'>
+            <!-- Boxicons CSS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="pole_rejestr">
+        <h2>Biblioteka miejska</h2>
+        <form method='post'>
+            <div class="field user-name-field">
+                <br> 
+                <div class="input-field">
+                    <input type="text" id="imie" name="imie" placeholder="Imie" class="imie">
+                </div>
+                <span class="error user-error">
+                    <i class="bx bx-error-circle error-icon"></i>
+                    <p class="error-text">Musi zaczynać się dużą literą. Powinno być bez znaków specjalnych.</p>
+                </span>
+            </div>
+            <div class="field user-surname-field">
+                <br> 
+                <div class="input-field">
+                    <input type="text" id="nazwisko" name="nazwisko" placeholder="Nazwisko" class="nazwisko">
+                </div>
+                <span class="error user-error">
+                    <i class="bx bx-error-circle error-icon"></i>
+                    <p class="error-text">Musi zaczynać się dużą literą. Powinno być bez znaków specjalnych.</p>
+                </span>
+            </div>
+            <div class="field email-field">
+                <br> 
+                <div class="input-field">
+                    <input type="email" id="email" name="email" placeholder="Podaj swój e-mail" class="email">
+                </div>
+                <span class="error email-error">
+                    <i class="bx bx-error-circle error-icon"></i>
+                    <p class="error-text">Błędny e-mail.</p>
+                </span>
+            </div> 
+            <div class="field create-password">
+                <br> 
+                <div class="input-field">
+                    <input type="password" id="haslo" name="haslo" placeholder="Stwórz hasło" class="password">
+                    <i class="bx bx-hide show-hide"></i>
+                </div>
+                <span class="error password-error">
+                    <i class="bx bx-error-circle error-icon"></i>
+                    <p class="error-text">Hasło powinno zawierać 8 znaków w tym minimum jedną dużą literę i jedną cyfrę.</p>
+                </span>
+            </div>
+            <div class="field confirm-password">
+                <br> 
+                <div class="input-field">
+                    <input type="password" name="powtorz_haslo" placeholder="Powtórz hasło" class="cPassword">
+                    <i class="bx bx-hide show-hide"></i>
+                </div>
+                <span class="error cPassword-error">
+                    <i class="bx bx-error-circle error-icon"></i>
+                    <p class="error-text">Hasło jest inne.</p>
+                </span>
+            </div>
+            <div class="input-field button">
+                <input type="submit" value="Zarejestruj się" class="przycisk">
+            </div>
+            <p>Masz już konto? <a href="login.html">Zaloguj się.</a></p>
+        </form>
+    </div>
+    <script src='signUp.js'></script>
+</body>

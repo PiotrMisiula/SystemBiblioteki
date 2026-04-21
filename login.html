@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Biblioteka Miejska - Logowanie</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='login.css'>
+    <!--<link rel="icon" href="logo.png">-->
+        <!-- Boxicons CSS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="pole_zaloguj">
+        <h2>Biblioteka miejska</h2>
+        <form id="loginForm" method="post">
+            <div class="field email">
+                <br> 
+                <div class="input-area">
+                    <input type="email" name="email" placeholder="Podaj e-mail">
+                </div>
+                <span class="error email-error">
+                    <i class="bx bx-error-circle error-icon"></i>
+                    <p class="error-text">Nie poprawny email.</p>
+                </span>
+            </div>
+            <div class="field password">
+                <br> 
+                <div class="input-area">
+                    <input type="password" name="haslo" placeholder="Podaj hasło">
+                    <i class="bx bx-hide show-hide"></i>
+                </div>
+                <span class="error password-error">
+                    <i class="bx bx-error-circle error-icon"></i>
+                    <p class="error-text">Nie poprawne haslo.</p>
+                </span>
+            </div>    
+            <br> 
+            <div class="input-area button">
+                <input type="submit" value="Zaloguj się" class="przycisk">
+            </div>
+            <p>Nie masz jeszcze konta? <a href="signUp.html">Zarejestruj się</a></p>
+        </form>
+    </div>
+    <script src='logowanie.js'></script>
+</body>
